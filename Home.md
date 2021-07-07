@@ -226,5 +226,5 @@ HWPLib는 Paragraph.getCharShape()로 접근할 수 있으며, kr.dogfoot.hwplib
 
 위에 예제의 hwp 파일은 다음과 같이 전체 페이지를 생성할 것이다.
 
-<img width="80%" src=https://user-images.githubusercontent.com/24711108/124711893-96bc8800-df39-11eb-80d0-e103fc6f2ce9.png">
+<img width="80%" src="https://user-images.githubusercontent.com/24711108/124711893-96bc8800-df39-11eb-80d0-e103fc6f2ce9.png">
 
