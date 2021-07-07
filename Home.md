@@ -108,7 +108,7 @@ HWPLib에서는 HWPFile.getDocInfo().getCharShapeList()로 접근할 수 있고,
 
 HWPLib에서는 HWPFile.getDocInfo().getNumberingList(), getBulletList()로 접근할 수 있고, kr.dogfoot.hwplib.object.docinfo.Numbering, Bullet 클래스로 저장된다.
 
-6) 문단 모양
+### 6) 문단 모양
 
 본문의 문단에서 사용하는 문단 모양 객체를 저장한다.
 
